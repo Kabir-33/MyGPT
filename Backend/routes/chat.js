@@ -49,6 +49,7 @@ router.get("/thread/:threadId", async(req, res) => {
     }
 });
 
+// Delete
 router.delete("/thread/:threadId", async (req, res) => {
     const {threadId} = req.params;
 
